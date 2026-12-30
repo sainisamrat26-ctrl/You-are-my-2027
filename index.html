@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10091f" />
+  <meta name="description" content="Create a free, personalised New Year surprise for someone special." />
+  <title>You Are My 2027 ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar"><a class="brand" href="#home"><span class="brand-mark">✦</span> little lantern</a><span class="free-pill">100% FREE · NO SIGN-UP</span></header>
+  <main>
+    <section class="intro" id="home">
+      <div class="eyebrow"><span></span> A LITTLE NEW YEAR MAGIC</div>
+      <h1>Make someone’s<br><em>2027 unforgettable.</em></h1>
+      <p class="intro-copy">A tiny digital keepsake, made with your wishes, promises and favourite memories. Just for them.</p>
+      <button class="primary start-btn" id="startBtn">Create your surprise <span>↗</span></button>
+      <div class="tiny-note">Free forever. Made with love, not a checkout page. ♡</div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-card"><div class="hero-stars">✦　·　✧　·　✦</div><div class="hero-from">A LITTLE NOTE FOR</div><div class="hero-name">Your person</div><div class="hero-script">Happy New Year</div><div class="hero-year">2027</div><div class="hero-spark">✧</div></div><span class="float f1">✦</span><span class="float f2">♡</span><span class="float f3">✧</span></div>
+    </section>
+
+    <section class="builder hidden" id="builder">
+      <div class="progress-wrap"><div class="progress-meta"><span id="stepLabel">STEP 1 OF 4</span><span id="stepPercent">25%</span></div><div class="progress-track"><div id="progressFill"></div></div></div>
+      <div class="panel">
+        <div class="step-content" id="stepContent"></div>
+        <div class="nav-row"><button class="text-btn" id="backBtn">← Back</button><button class="primary" id="nextBtn">Continue →</button></div>
+      </div>
+      <p class="privacy-note">🔒 Your photos stay in this browser. Nothing is uploaded to a server.</p>
+    </section>
+
+    <section class="final hidden" id="finalScreen">
+      <div class="final-top"><span class="eyebrow">YOUR LITTLE SURPRISE IS READY</span><button class="text-btn" id="editBtn">← Edit details</button></div>
+      <div class="story" id="story">
+        <div class="story-stars" id="storyStars"></div>
+        <div class="story-inner">
+          <div class="story-kicker">A NEW YEAR NOTE · 2027</div>
+          <h2>Happy New Year,<br><em id="storyName">you</em></h2>
+          <p class="story-from">A little wish from <span id="storyFrom">someone who cares</span></p>
+          <div class="gold-line"></div>
+          <p class="story-message" id="storyMessage"></p>
+          <div class="memory-grid" id="memoryGrid"></div>
+          <div class="wish-list" id="wishList"></div>
+          <div class="promise-line" id="promiseLine"></div>
+          <div class="end-mark">✦ &nbsp; with love, always &nbsp; ✦</div>
+        </div>
+        <div class="firework fw-one">✹</div><div class="firework fw-two">✧</div><div class="firework fw-three">✹</div>
+      </div>
+      <div class="final-actions"><button class="primary" id="downloadBtn">Download your surprise ↓</button><button class="secondary" id="shareBtn">Share ✨</button></div>
+      <p class="tiny-note" id="actionNote">Your surprise is free. No account, payment or private-link fee.</p>
+    </section>
+  </main>
+  <footer>Made for the people who make a year feel special. <span>♡</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
